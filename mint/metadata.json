@@ -1,0 +1,7 @@
+{
+  "name": "Pi42",
+  "description": "Mon NFT pour le projet TokenizeArt de 42.",
+  "image": "ipfs://<CID_IMAGE>",
+  "artist": "pirabaud",
+  "attributes": [{ "trait_type": "Artist", "value": "pirabaud" }]
+}
